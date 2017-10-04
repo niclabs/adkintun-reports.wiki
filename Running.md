@@ -7,3 +7,5 @@ If you want to generate reports out of schedule you can run either of the follow
 $ python manage.py generate_reports -m <month> -y <year>
 $ python manage.py generate_and_import_reports -m <month> -y <year>
 ```
+
+# Remember to edit the config file!
