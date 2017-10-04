@@ -1,0 +1,1 @@
+The sqlalchemy models of the databases are distributed in two modules: **models_frontend** and **models_server**.
